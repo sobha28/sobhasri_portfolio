@@ -1,91 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Portfolio</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects | Sobha Sri Gnanasampanthavel</title>
+<meta name="description" content="Sobha Sri Gnanasampanthavel, Computer Science engineering student looking for an entry-level software role.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:wght@600&display=swap">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <nav class="navbar">
-    <div class="container">
-      <div class="nav-wrapper">
-        <div class="logo"><a href="index.html" class="logo-text">Portfolio</a></div>
-        <div class="nav-menu" id="navMenu">
-          <a href="index.html" class="nav-link">Home</a>
-          <a href="about.html" class="nav-link">About</a>
-          <a href="projects.html" class="nav-link active">Projects</a>
-          <a href="skills.html" class="nav-link">Skills</a>
-          <a href="contact.html" class="nav-link">Contact</a>
-        </div>
-        <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
-      </div>
-    </div>
-  </nav>
-
-  <section class="projects page-section">
-    <div class="container">
-      <h1 class="page-title">Featured Projects</h1>
-      <div class="projects-grid">
-
-        <div class="project-card">
-          <div class="project-image"><div class="image-placeholder-large"><i class="fas fa-robot"></i></div></div>
-          <div class="project-info">
-            <h3>Jaan-Assist</h3>
-            <p>An intelligent assistant web application built with a full-stack approach. Features a responsive UI with dynamic interactions powered by a robust Spring Boot backend.</p>
-            <div class="project-tags">
-              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Java</span><span class="tag">Spring Boot</span>
-            </div>
-            <a href="https://github.com/sobha28/Jaan-assit" target="_blank" class="project-link">View on GitHub <i class="fab fa-github"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image"><div class="image-placeholder-large"><i class="fas fa-book-open"></i></div></div>
-          <div class="project-info">
-            <h3>Daily Journal</h3>
-            <p>A personal journaling application that allows users to create, manage and reflect on daily entries. Built with a clean and intuitive interface backed by a solid Java foundation.</p>
-            <div class="project-tags"><span class="tag">Java</span></div>
-            <a href="https://github.com/sobha28/daily-journal" target="_blank" class="project-link">View on GitHub <i class="fab fa-github"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image"><div class="image-placeholder-large"><i class="fas fa-tasks"></i></div></div>
-          <div class="project-info">
-            <h3>Collaborative Team Management Suite</h3>
-            <p>Developed a real-time collaboration platform enabling distributed teams to manage projects efficiently. Includes task automation, resource allocation, and integrated communication tools.</p>
-            <div class="project-tags">
-              <span class="tag">Vue.js</span><span class="tag">Firebase</span><span class="tag">WebSocket</span>
-            </div>
-            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-image"><div class="image-placeholder-large"><i class="fas fa-chart-line"></i></div></div>
-          <div class="project-info">
-            <h3>Machine Learning Recommendation Engine</h3>
-            <p>Engineered an ML-powered recommendation system that increased user engagement by 45%. Integrated with existing infrastructure using Python and TensorFlow for real-time personalization.</p>
-            <div class="project-tags">
-              <span class="tag">D3.js</span><span class="tag">Python</span><span class="tag">PostgreSQL</span>
-            </div>
-            <a href="#" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container">
-      <p>&copy; 2024 Sobha Sri Gnanasampanthavel. All rights reserved.</p>
-      <p>Designed and Built with <i class="fas fa-heart"></i> by Sobha Sri Gnanasampanthavel</p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+<header class="wrap"><a class="brand" href="index.html">Sobha Sri G</a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></nav></header>
+<main class="wrap">
+<h1>Projects</h1><article class="row"><h2>Government Scheme Eligibility Checker</h2><div><p>Helps people find government schemes they qualify for, based on details such as age, income and category. REST APIs serve the eligibility logic, with schemes and user inputs stored in a database.</p><p class="muted">Java, Spring Boot, HTML, CSS, JavaScript</p><a href="https://github.com/sobha28/Jaan-assit" target="_blank" rel="noopener">Source code on GitHub</a></div></article><article class="row"><h2>OMR Sheet Evaluation</h2><div><p>Automates exam checking: upload scanned OMR sheets, detect the marked answers, compare them with the key and see scores and analysis instantly.</p><p class="muted">Python, Streamlit, image processing, SQLite</p><a href="https://github.com/sobha28/omr-sheet-evolution" target="_blank" rel="noopener">Source code on GitHub</a></div></article><article class="row"><h2>Bin2Bank</h2><div><p>A web application for waste resource collection, focused on sustainability and efficient resource tracking.</p><p class="muted">Python, HTML, CSS</p></div></article><article class="row"><h2>Daily Journal</h2><div><p>A small tool that creates a dated entry file each day, organised into folders by year and month.</p><p class="muted">Java</p><a href="https://github.com/sobha28/daily-journal" target="_blank" rel="noopener">Source code on GitHub</a></div></article>
+</main>
+<footer class="wrap">© 2026 Sobha Sri Gnanasampanthavel</footer>
+<script src="script.js"></script>
 </body>
 </html>
